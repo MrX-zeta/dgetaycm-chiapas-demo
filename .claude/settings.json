@@ -29,7 +29,9 @@
       "Bash(git switch:*)",
       "Bash(git checkout -b:*)",
       "Bash(git push -u origin feat/01-demo-propuestas)",
-      "Bash(git push origin feat/01-demo-propuestas)"
+      "Bash(git push origin feat/01-demo-propuestas)",
+      "Bash(git push -u origin feat/02-nombre-a-inicio)",
+      "Bash(git push origin feat/02-nombre-a-inicio)"
     ]
   }
 }
