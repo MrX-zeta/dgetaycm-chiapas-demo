@@ -17,7 +17,7 @@ Una demo con las tres propuestas de diseño de la biblioteca de documentos de lo
 3. `DESIGN.md`
 4. `CODE_STYLE.md`
 
-Si algo contradice a `siguiente.md`, gana `siguiente.md`: aquí no hay rama `development` ni backend. Si falta un documento que la tarea necesita, detente y anótalo en `ai/handoff/reporte.md`.
+Si algo contradice a `siguiente.md`, gana `siguiente.md`: aquí no hay backend. Si falta un documento que la tarea necesita, detente y anótalo en `ai/handoff/reporte.md`.
 
 ## Skills de diseño
 
