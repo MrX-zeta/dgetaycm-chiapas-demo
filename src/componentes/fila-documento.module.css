@@ -110,7 +110,8 @@ a.titulo:focus-visible::after {
   font-size: 17px;
 }
 
-:global([data-propuesta='a']) .peso {
+:global([data-propuesta='a']) .peso,
+:global([data-propuesta='b']) .peso {
   justify-self: end;
 }
 
@@ -218,7 +219,8 @@ a.titulo:focus-visible::after {
     margin-left: 14px;
   }
 
-  :global([data-propuesta='a']) .peso {
+  :global([data-propuesta='a']) .peso,
+  :global([data-propuesta='b']) .peso {
     justify-self: start;
   }
 
