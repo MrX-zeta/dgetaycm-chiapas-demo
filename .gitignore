@@ -1,0 +1,23 @@
+# Trabajo local
+ai/
+capturas/
+
+# Secretos
+.env
+.env.*
+
+# Dependencias y compilados
+node_modules/
+.next/
+out/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+next-env.d.ts
+
+# Sistema y registros
+*.log
+.vercel
+.DS_Store
+Thumbs.db
