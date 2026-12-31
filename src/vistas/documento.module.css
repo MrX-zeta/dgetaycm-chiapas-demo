@@ -39,6 +39,7 @@
 
 .tituloVacio {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
   height: 1.15em;
   margin-top: 20px;

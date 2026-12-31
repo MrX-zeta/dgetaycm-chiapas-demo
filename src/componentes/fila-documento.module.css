@@ -175,6 +175,14 @@ a.titulo:focus-visible::after {
   }
 }
 
+/* Junto a una columna lateral, el renglón de C se queda sin aire antes que los otros */
+@media (min-width: 900px) and (max-width: 1159px) {
+  :global([data-propuesta='c']) .fila {
+    grid-template-columns: 1fr auto 56px 60px 44px;
+    column-gap: 14px;
+  }
+}
+
 @media (max-width: 899px) {
   .detalle {
     display: none;

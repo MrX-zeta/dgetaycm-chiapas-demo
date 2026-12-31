@@ -1,6 +1,7 @@
 .portada {
   display: flex;
   flex-direction: column;
+  gap: 32px;
   justify-content: space-between;
 }
 
@@ -99,6 +100,7 @@
 
 .cola {
   position: absolute;
+  right: 0;
   clip-path: inset(50%);
 }
 

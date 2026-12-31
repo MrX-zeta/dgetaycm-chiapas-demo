@@ -191,3 +191,18 @@
     backdrop-filter: blur(14px);
   }
 }
+
+/* "Área Académica" cabe justo en un tercio de 360 px */
+@media (max-width: 379px) {
+  .menu:not([data-fija='true']) a {
+    letter-spacing: -0.03em;
+  }
+
+  :global([data-propuesta='a']) .menu:not([data-fija='true']) {
+    padding: 6px 4px;
+  }
+
+  :global([data-propuesta='b']) .hueco .menu:not([data-fija='true']) a {
+    font-size: 14px;
+  }
+}

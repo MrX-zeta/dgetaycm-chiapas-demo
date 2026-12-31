@@ -99,7 +99,7 @@
 
   :global([data-propuesta='b']) .columnas,
   :global([data-propuesta='c']) .columnas {
-    grid-template-columns: minmax(240px, 328px) minmax(0, 1fr);
+    grid-template-columns: clamp(232px, 23vw, 328px) minmax(0, 1fr);
   }
 }
 

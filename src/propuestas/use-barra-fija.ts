@@ -10,12 +10,10 @@ export function useBarraFija() {
 
   useEffect(() => {
     if (!hueco.current) return;
-    let primera = true;
     const vigia = new IntersectionObserver(([{ isIntersecting, boundingClientRect }]) => {
       const fija = !isIntersecting && boundingClientRect.top < 0;
-      // Al cargar arriba no se anota nada, para no animar un cambio que no ocurrió
-      if (fija || !primera) setEstaFija(fija);
-      primera = false;
+      // Mientras no se haya fijado nunca sigue sin valor, para no animar un cambio que no ocurrió
+      setEstaFija((antes) => (antes === undefined && !fija ? undefined : fija));
     });
     vigia.observe(hueco.current);
     return () => vigia.disconnect();

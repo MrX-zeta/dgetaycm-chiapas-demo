@@ -222,6 +222,11 @@
   .menu[data-fija='true'] a {
     padding: 0 10px;
   }
+
+  .menu:not([data-fija='true']) .carpeta:not(:first-child) a {
+    padding-left: 26px;
+    letter-spacing: -0.02em;
+  }
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -361,5 +366,11 @@
 
   .carpetas[data-vista='inicio'] .menu:not([data-fija='true']) .carpeta[data-id='inicio'] {
     display: list-item;
+  }
+}
+
+@media (max-width: 379px) {
+  .carpetas:not([data-vista='inicio']) .menu:not([data-fija='true']) a {
+    letter-spacing: -0.03em;
   }
 }
