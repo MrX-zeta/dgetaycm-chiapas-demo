@@ -1,0 +1,69 @@
+/* Lo que distingue a cada propuesta además del color. Los componentes solo leen estas variables. */
+[data-propuesta] {
+  --titulo-pagina: 46px;
+  --titulo-inicio: 72px;
+  --titulo-tarjeta: 26px;
+  --relleno: 28px;
+  --margen: 40px;
+  --separacion: 16px;
+  --barra-alto: 60px;
+  --barra-arriba: 16px;
+
+  --tarjeta-fondo: var(--superficie);
+  --tarjeta-borde: 1px solid var(--linea);
+  --tarjeta-radio: 24px;
+  --fila-linea: var(--linea);
+
+  /* Opción, pestaña o filtro elegido */
+  --elegido: var(--tinta);
+  --sobre-elegido: var(--claro);
+  /* Renglón elegido en una lista */
+  --renglon-elegido: var(--suave);
+}
+
+[data-propuesta='a'] {
+  --fuente-titulo: var(--plex-serif), Georgia, serif;
+  --fuente-texto: var(--plex-sans), system-ui, sans-serif;
+  --peso-titulo: 500;
+}
+
+[data-propuesta='b'] {
+  --titulo-inicio: 76px;
+  --fuente-titulo: var(--source-serif), Georgia, serif;
+  --fuente-texto: var(--source-sans), system-ui, sans-serif;
+  --peso-titulo: 600;
+  --elegido: var(--acento);
+  --sobre-elegido: var(--sobre-acento);
+  --renglon-elegido: var(--acento);
+}
+
+[data-propuesta='c'] {
+  --titulo-inicio: 68px;
+  --fuente-titulo: var(--public-sans), system-ui, sans-serif;
+  --fuente-texto: var(--public-sans), system-ui, sans-serif;
+  --peso-titulo: 700;
+  --tarjeta-fondo: color-mix(in srgb, var(--claro) 80%, transparent);
+  --tarjeta-borde: 0;
+  --tarjeta-radio: 20px;
+  --fila-linea: var(--tinta);
+  --renglon-elegido: var(--acento);
+}
+
+@media (max-width: 899px) {
+  [data-propuesta] {
+    --titulo-pagina: 30px;
+    --titulo-inicio: 34px;
+    --titulo-tarjeta: 22px;
+    --relleno: 20px;
+    --margen: 16px;
+    --barra-alto: 56px;
+    --barra-arriba: 12px;
+  }
+  [data-propuesta='b'] {
+    --titulo-inicio: 36px;
+  }
+  [data-propuesta='c'] {
+    --titulo-inicio: 35px;
+    --margen: 12px;
+  }
+}

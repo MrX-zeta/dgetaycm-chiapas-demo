@@ -1,0 +1,746 @@
+{
+  "nota": "Todo es de ejemplo. No corresponde a documentos ni planteles reales.",
+  "documentos": [
+    {
+      "id": "circular-118-2026",
+      "titulo": "Calendario de evaluaciones parciales",
+      "numero": "118/2026",
+      "seccion": "circulares",
+      "area": "control escolar",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-12-14",
+      "ciclo": "2026-2027",
+      "periodo": "ago_ene",
+      "semestres": [1, 3, 5],
+      "archivos": [
+        {
+          "nombre": "Calendario de evaluaciones.pdf",
+          "tipo": "PDF",
+          "peso": "1.2 MB"
+        },
+        {
+          "nombre": "Anexo, fechas por semestre.xlsx",
+          "tipo": "XLSX",
+          "peso": "86 KB"
+        }
+      ]
+    },
+    {
+      "id": "cambio-carrera",
+      "titulo": "Formatos para cambio de carrera",
+      "numero": null,
+      "seccion": "manuales",
+      "area": null,
+      "tema": "Cambio de carrera",
+      "detalle": "2 archivos",
+      "fecha": "2026-12-09",
+      "ciclo": "2026-2027",
+      "periodo": "ago_ene",
+      "semestres": [],
+      "archivos": [
+        {
+          "nombre": "Solicitud de cambio de carrera.docx",
+          "tipo": "DOCX",
+          "peso": "180 KB"
+        },
+        {
+          "nombre": "Carta del tutor.docx",
+          "tipo": "DOCX",
+          "peso": "160 KB"
+        }
+      ]
+    },
+    {
+      "id": "circular-115-2026",
+      "titulo": "Registro de servicio social",
+      "numero": "115/2026",
+      "seccion": "circulares",
+      "area": "control escolar",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-12-04",
+      "ciclo": "2026-2027",
+      "periodo": "ago_ene",
+      "semestres": [5],
+      "archivos": [
+        {
+          "nombre": "Registro de servicio social.pdf",
+          "tipo": "PDF",
+          "peso": "640 KB"
+        }
+      ]
+    },
+    {
+      "id": "planeaciones-primer",
+      "titulo": "Planeaciones didácticas de primer semestre",
+      "numero": null,
+      "seccion": "area-academica",
+      "area": null,
+      "tema": "Planeaciones didácticas",
+      "detalle": null,
+      "fecha": "2026-12-02",
+      "ciclo": "2026-2027",
+      "periodo": "ago_ene",
+      "semestres": [1],
+      "archivos": [
+        {
+          "nombre": "Planeaciones didácticas de primer semestre.xlsx",
+          "tipo": "XLSX",
+          "peso": "860 KB"
+        }
+      ]
+    },
+    {
+      "id": "circular-112-2026",
+      "titulo": "Convocatoria de formación docente",
+      "numero": "112/2026",
+      "seccion": "circulares",
+      "area": "Área Académica",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-11-27",
+      "ciclo": "2026-2027",
+      "periodo": "ago_ene",
+      "semestres": [],
+      "archivos": [
+        {
+          "nombre": "Convocatoria de formación docente.pdf",
+          "tipo": "PDF",
+          "peso": "2.4 MB"
+        }
+      ]
+    },
+    {
+      "id": "circular-109-2026",
+      "titulo": "Entrega de planeaciones didácticas",
+      "numero": "109/2026",
+      "seccion": "circulares",
+      "area": "Área Académica",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-11-19",
+      "ciclo": "2026-2027",
+      "periodo": "ago_ene",
+      "semestres": [1, 3, 5],
+      "archivos": [
+        {
+          "nombre": "Entrega de planeaciones didácticas.docx",
+          "tipo": "DOCX",
+          "peso": "310 KB"
+        }
+      ]
+    },
+    {
+      "id": "normas-2026",
+      "titulo": "Normas de control escolar 2026-2027",
+      "numero": null,
+      "seccion": "manuales",
+      "area": null,
+      "tema": "Normas de control escolar",
+      "detalle": "Vigente",
+      "fecha": "2026-11-18",
+      "ciclo": "2026-2027",
+      "periodo": "ago_ene",
+      "semestres": [],
+      "archivos": [
+        {
+          "nombre": "Normas de control escolar 2026-2027.pdf",
+          "tipo": "PDF",
+          "peso": "4.8 MB"
+        }
+      ]
+    },
+    {
+      "id": "circular-104-2026",
+      "titulo": "Concentrado de evaluaciones del primer parcial",
+      "numero": "104/2026",
+      "seccion": "circulares",
+      "area": "control escolar",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-11-06",
+      "ciclo": "2026-2027",
+      "periodo": "ago_ene",
+      "semestres": [1, 3, 5],
+      "archivos": [
+        {
+          "nombre": "Concentrado de evaluaciones del primer parcial.xlsx",
+          "tipo": "XLSX",
+          "peso": "860 KB"
+        }
+      ]
+    },
+    {
+      "id": "circular-098-2026",
+      "titulo": "Reunión de consejo técnico",
+      "numero": "98/2026",
+      "seccion": "circulares",
+      "area": "Área Académica",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-10-22",
+      "ciclo": "2026-2027",
+      "periodo": "ago_ene",
+      "semestres": [],
+      "archivos": [
+        {
+          "nombre": "Reunión de consejo técnico.pdf",
+          "tipo": "PDF",
+          "peso": "980 KB"
+        }
+      ]
+    },
+    {
+      "id": "circular-095-2026",
+      "titulo": "Fechas de exámenes extraordinarios",
+      "numero": "95/2026",
+      "seccion": "circulares",
+      "area": "control escolar",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-10-14",
+      "ciclo": "2026-2027",
+      "periodo": "ago_ene",
+      "semestres": [1, 3, 5],
+      "archivos": [
+        {
+          "nombre": "Fechas de exámenes extraordinarios.pdf",
+          "tipo": "PDF",
+          "peso": "410 KB"
+        }
+      ]
+    },
+    {
+      "id": "circular-091-2026",
+      "titulo": "Actualización de datos de los planteles",
+      "numero": "91/2026",
+      "seccion": "circulares",
+      "area": "control escolar",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-10-05",
+      "ciclo": "2026-2027",
+      "periodo": "ago_ene",
+      "semestres": [],
+      "archivos": [
+        {
+          "nombre": "Actualización de datos de los planteles.xlsx",
+          "tipo": "XLSX",
+          "peso": "220 KB"
+        }
+      ]
+    },
+    {
+      "id": "guia-siseems",
+      "titulo": "Guía rápida de SISEEMS",
+      "numero": null,
+      "seccion": "manuales",
+      "area": null,
+      "tema": "Normas de control escolar",
+      "detalle": "Para personal de control escolar",
+      "fecha": "2026-10-05",
+      "ciclo": "2026-2027",
+      "periodo": "ago_ene",
+      "semestres": [],
+      "archivos": [
+        {
+          "nombre": "Guía rápida de SISEEMS.pdf",
+          "tipo": "PDF",
+          "peso": "2.1 MB"
+        }
+      ]
+    },
+    {
+      "id": "circular-087-2026",
+      "titulo": "Semana de formación socioemocional",
+      "numero": "87/2026",
+      "seccion": "circulares",
+      "area": "Área Académica",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-09-25",
+      "ciclo": "2026-2027",
+      "periodo": "ago_ene",
+      "semestres": [1, 3, 5],
+      "archivos": [
+        {
+          "nombre": "Semana de formación socioemocional.pdf",
+          "tipo": "PDF",
+          "peso": "1.6 MB"
+        }
+      ]
+    },
+    {
+      "id": "circular-083-2026",
+      "titulo": "Revisión de programas académicos",
+      "numero": "83/2026",
+      "seccion": "circulares",
+      "area": "Área Académica",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-09-17",
+      "ciclo": "2026-2027",
+      "periodo": "ago_ene",
+      "semestres": [],
+      "archivos": [
+        {
+          "nombre": "Revisión de programas académicos.docx",
+          "tipo": "DOCX",
+          "peso": "280 KB"
+        }
+      ]
+    },
+    {
+      "id": "portabilidad-interna",
+      "titulo": "Portabilidad interna",
+      "numero": null,
+      "seccion": "manuales",
+      "area": null,
+      "tema": "Portabilidad",
+      "detalle": "Entre planteles",
+      "fecha": "2026-09-12",
+      "ciclo": "2026-2027",
+      "periodo": "ago_ene",
+      "semestres": [],
+      "archivos": [
+        {
+          "nombre": "Portabilidad interna.pdf",
+          "tipo": "PDF",
+          "peso": "720 KB"
+        }
+      ]
+    },
+    {
+      "id": "portabilidad-externa",
+      "titulo": "Portabilidad externa",
+      "numero": null,
+      "seccion": "manuales",
+      "area": null,
+      "tema": "Portabilidad",
+      "detalle": "Desde otro subsistema",
+      "fecha": "2026-09-12",
+      "ciclo": "2026-2027",
+      "periodo": "ago_ene",
+      "semestres": [],
+      "archivos": [
+        {
+          "nombre": "Portabilidad externa.pdf",
+          "tipo": "PDF",
+          "peso": "690 KB"
+        }
+      ]
+    },
+    {
+      "id": "circular-079-2026",
+      "titulo": "Registro de grupos de primer semestre",
+      "numero": "79/2026",
+      "seccion": "circulares",
+      "area": "control escolar",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-09-08",
+      "ciclo": "2026-2027",
+      "periodo": "ago_ene",
+      "semestres": [1],
+      "archivos": [
+        {
+          "nombre": "Registro de grupos de primer semestre.xlsx",
+          "tipo": "XLSX",
+          "peso": "540 KB"
+        }
+      ]
+    },
+    {
+      "id": "circular-074-2026",
+      "titulo": "Inicio del periodo agosto a enero",
+      "numero": "74/2026",
+      "seccion": "circulares",
+      "area": "control escolar",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-08-24",
+      "ciclo": "2026-2027",
+      "periodo": "ago_ene",
+      "semestres": [1, 3, 5],
+      "archivos": [
+        {
+          "nombre": "Inicio del periodo agosto a enero.pdf",
+          "tipo": "PDF",
+          "peso": "520 KB"
+        }
+      ]
+    },
+    {
+      "id": "documentacion",
+      "titulo": "Lista de documentación requerida",
+      "numero": null,
+      "seccion": "manuales",
+      "area": null,
+      "tema": "Documentación requerida",
+      "detalle": "Todos los trámites",
+      "fecha": "2026-08-20",
+      "ciclo": "2026-2027",
+      "periodo": "ago_ene",
+      "semestres": [],
+      "archivos": [
+        {
+          "nombre": "Lista de documentación requerida.pdf",
+          "tipo": "PDF",
+          "peso": "260 KB"
+        }
+      ]
+    },
+    {
+      "id": "circular-070-2026",
+      "titulo": "Inducción a docentes de nuevo ingreso",
+      "numero": "70/2026",
+      "seccion": "circulares",
+      "area": "Área Académica",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-08-17",
+      "ciclo": "2026-2027",
+      "periodo": "ago_ene",
+      "semestres": [],
+      "archivos": [
+        {
+          "nombre": "Inducción a docentes de nuevo ingreso.pdf",
+          "tipo": "PDF",
+          "peso": "1.4 MB"
+        }
+      ]
+    },
+    {
+      "id": "circular-066-2026",
+      "titulo": "Lineamientos de reinscripción",
+      "numero": "66/2026",
+      "seccion": "circulares",
+      "area": "control escolar",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-08-05",
+      "ciclo": "2026-2027",
+      "periodo": "ago_ene",
+      "semestres": [3, 5],
+      "archivos": [
+        {
+          "nombre": "Lineamientos de reinscripción.pdf",
+          "tipo": "PDF",
+          "peso": "730 KB"
+        }
+      ]
+    },
+    {
+      "id": "circular-061-2026",
+      "titulo": "Cierre del periodo febrero a julio",
+      "numero": "61/2026",
+      "seccion": "circulares",
+      "area": "control escolar",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-07-10",
+      "ciclo": "2025-2026",
+      "periodo": "feb_jul",
+      "semestres": [2, 4, 6],
+      "archivos": [
+        {
+          "nombre": "Cierre del periodo febrero a julio.pdf",
+          "tipo": "PDF",
+          "peso": "460 KB"
+        }
+      ]
+    },
+    {
+      "id": "circular-057-2026",
+      "titulo": "Entrega de certificados",
+      "numero": "57/2026",
+      "seccion": "circulares",
+      "area": "control escolar",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-06-29",
+      "ciclo": "2025-2026",
+      "periodo": "feb_jul",
+      "semestres": [6],
+      "archivos": [
+        {
+          "nombre": "Entrega de certificados.pdf",
+          "tipo": "PDF",
+          "peso": "390 KB"
+        }
+      ]
+    },
+    {
+      "id": "circular-052-2026",
+      "titulo": "Evaluación de planeaciones didácticas",
+      "numero": "52/2026",
+      "seccion": "circulares",
+      "area": "Área Académica",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-06-12",
+      "ciclo": "2025-2026",
+      "periodo": "feb_jul",
+      "semestres": [2, 4, 6],
+      "archivos": [
+        {
+          "nombre": "Evaluación de planeaciones didácticas.docx",
+          "tipo": "DOCX",
+          "peso": "260 KB"
+        }
+      ]
+    },
+    {
+      "id": "circular-047-2026",
+      "titulo": "Segundo concentrado de evaluaciones",
+      "numero": "47/2026",
+      "seccion": "circulares",
+      "area": "control escolar",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-05-22",
+      "ciclo": "2025-2026",
+      "periodo": "feb_jul",
+      "semestres": [2, 4, 6],
+      "archivos": [
+        {
+          "nombre": "Segundo concentrado de evaluaciones.xlsx",
+          "tipo": "XLSX",
+          "peso": "910 KB"
+        }
+      ]
+    },
+    {
+      "id": "circular-043-2026",
+      "titulo": "Sesión de consejo técnico de mayo",
+      "numero": "43/2026",
+      "seccion": "circulares",
+      "area": "Área Académica",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-05-08",
+      "ciclo": "2025-2026",
+      "periodo": "feb_jul",
+      "semestres": [],
+      "archivos": [
+        {
+          "nombre": "Sesión de consejo técnico de mayo.pdf",
+          "tipo": "PDF",
+          "peso": "870 KB"
+        }
+      ]
+    },
+    {
+      "id": "circular-038-2026",
+      "titulo": "Registro de titulación",
+      "numero": "38/2026",
+      "seccion": "circulares",
+      "area": "control escolar",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-04-21",
+      "ciclo": "2025-2026",
+      "periodo": "feb_jul",
+      "semestres": [6],
+      "archivos": [
+        {
+          "nombre": "Registro de titulación.pdf",
+          "tipo": "PDF",
+          "peso": "600 KB"
+        }
+      ]
+    },
+    {
+      "id": "circular-033-2026",
+      "titulo": "Taller de formación docente",
+      "numero": "33/2026",
+      "seccion": "circulares",
+      "area": "Área Académica",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-04-07",
+      "ciclo": "2025-2026",
+      "periodo": "feb_jul",
+      "semestres": [],
+      "archivos": [
+        {
+          "nombre": "Taller de formación docente.pdf",
+          "tipo": "PDF",
+          "peso": "1.9 MB"
+        }
+      ]
+    },
+    {
+      "id": "circular-027-2026",
+      "titulo": "Primer concentrado de evaluaciones",
+      "numero": "27/2026",
+      "seccion": "circulares",
+      "area": "control escolar",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-03-18",
+      "ciclo": "2025-2026",
+      "periodo": "feb_jul",
+      "semestres": [2, 4, 6],
+      "archivos": [
+        {
+          "nombre": "Primer concentrado de evaluaciones.xlsx",
+          "tipo": "XLSX",
+          "peso": "840 KB"
+        }
+      ]
+    },
+    {
+      "id": "circular-019-2026",
+      "titulo": "Portabilidad entre planteles",
+      "numero": "19/2026",
+      "seccion": "circulares",
+      "area": "control escolar",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-02-25",
+      "ciclo": "2025-2026",
+      "periodo": "feb_jul",
+      "semestres": [2, 4, 6],
+      "archivos": [
+        {
+          "nombre": "Portabilidad entre planteles.pdf",
+          "tipo": "PDF",
+          "peso": "700 KB"
+        }
+      ]
+    },
+    {
+      "id": "circular-012-2026",
+      "titulo": "Inicio del periodo febrero a julio",
+      "numero": "12/2026",
+      "seccion": "circulares",
+      "area": "control escolar",
+      "tema": null,
+      "detalle": null,
+      "fecha": "2026-02-09",
+      "ciclo": "2025-2026",
+      "periodo": "feb_jul",
+      "semestres": [2, 4, 6],
+      "archivos": [
+        {
+          "nombre": "Inicio del periodo febrero a julio.pdf",
+          "tipo": "PDF",
+          "peso": "500 KB"
+        }
+      ]
+    }
+  ],
+  "planteles": [
+    {
+      "id": "plantel-1",
+      "nombre": "Plantel de ejemplo 1",
+      "municipio": "Tuxtla Gutiérrez",
+      "mapa": {
+        "x": 401,
+        "y": 337
+      },
+      "extensiones": [
+        {
+          "nombre": "Extensión de ejemplo 1",
+          "municipio": "Chiapa de Corzo"
+        },
+        {
+          "nombre": "Extensión de ejemplo 2",
+          "municipio": "Berriozábal"
+        }
+      ]
+    },
+    {
+      "id": "plantel-2",
+      "nombre": "Plantel de ejemplo 2",
+      "municipio": "Tapachula",
+      "mapa": {
+        "x": 600,
+        "y": 773
+      },
+      "extensiones": [
+        {
+          "nombre": "Extensión de ejemplo 1",
+          "municipio": "Huixtla"
+        }
+      ]
+    },
+    {
+      "id": "plantel-3",
+      "nombre": "Plantel de ejemplo 3",
+      "municipio": "Tonalá",
+      "mapa": {
+        "x": 265,
+        "y": 492
+      },
+      "extensiones": []
+    },
+    {
+      "id": "plantel-4",
+      "nombre": "Plantel de ejemplo 4",
+      "municipio": "Comitán",
+      "mapa": {
+        "x": 632,
+        "y": 455
+      },
+      "extensiones": [
+        {
+          "nombre": "Extensión de ejemplo 1",
+          "municipio": "La Trinitaria"
+        }
+      ]
+    },
+    {
+      "id": "plantel-5",
+      "nombre": "Plantel de ejemplo 5",
+      "municipio": "Ocosingo",
+      "mapa": {
+        "x": 638,
+        "y": 299
+      },
+      "extensiones": []
+    },
+    {
+      "id": "plantel-6",
+      "nombre": "Plantel de ejemplo 6",
+      "municipio": "Palenque",
+      "mapa": {
+        "x": 666,
+        "y": 157
+      },
+      "extensiones": [
+        {
+          "nombre": "Extensión de ejemplo 1",
+          "municipio": "Salto de Agua"
+        },
+        {
+          "nombre": "Extensión de ejemplo 2",
+          "municipio": "Catazajá"
+        },
+        {
+          "nombre": "Extensión de ejemplo 3",
+          "municipio": "La Libertad"
+        }
+      ]
+    },
+    {
+      "id": "plantel-7",
+      "nombre": "Plantel de ejemplo 7",
+      "municipio": "Pijijiapan",
+      "mapa": {
+        "x": 385,
+        "y": 587
+      },
+      "extensiones": []
+    }
+  ],
+  "ciudades": [
+    {
+      "nombre": "San Cristóbal de las Casas",
+      "x": 518,
+      "y": 337
+    }
+  ]
+}

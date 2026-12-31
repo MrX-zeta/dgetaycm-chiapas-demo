@@ -1,0 +1,58 @@
+/* Colores exactos de Figma. Un acento por propuesta. */
+:root {
+  --foco: #f0793f;
+  --exito: #5fae8b;
+  --error: #b3261e;
+  --pdf-fondo: #f5d5d1;
+  --pdf-texto: #8f1d18;
+  --word-fondo: #d3e0f6;
+  --word-texto: #17458f;
+  --excel-fondo: #d0e8d7;
+  --excel-texto: #14592f;
+  --imagen-fondo: #e3daf1;
+  --imagen-texto: #553285;
+}
+
+[data-propuesta='a'] {
+  --fondo: #f8f8fa;
+  --superficie: #fdfdfe;
+  --tinta: #111111;
+  --secundario: #55565c;
+  --linea: #d3d5dc;
+  --suave: #e7e8ec;
+  --claro: #f8f8fa;
+  --acento: #0249e1;
+  --sobre-acento: #f8f8fa;
+  --boton: #0249e1;
+}
+
+[data-propuesta='b'] {
+  --fondo: #f5f5f5;
+  --superficie: #fcfcfb;
+  --tinta: #090909;
+  --secundario: #52524e;
+  --linea: #dcdcd8;
+  --suave: #dcdcd8;
+  --claro: #f5f5f5;
+  --acento: #a9c6a0;
+  --sobre-acento: #090909;
+  --boton: #090909;
+}
+
+[data-propuesta='c'] {
+  --fondo: #f1f1f1;
+  --superficie: #f8f8fa;
+  --tinta: #131313;
+  --secundario: #505050;
+  --linea: #d2d2cf;
+  --suave: #e3e3e0;
+  --claro: #f8f8fa;
+  --acento: #ebd09a;
+  --sobre-acento: #131313;
+  --boton: #131313;
+  --grafito: #4a4a47;
+  --acero: #90908b;
+  --plata: #b7b7b2;
+  --gris: #d2d2cf;
+  --niebla: #e3e3e0;
+}

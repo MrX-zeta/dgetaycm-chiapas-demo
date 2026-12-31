@@ -1,0 +1,10 @@
+.claude/
+.next/
+ai/
+capturas/
+out/
+playwright-report/
+public/
+test-results/
+*.md
+package-lock.json
