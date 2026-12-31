@@ -14,9 +14,13 @@
   --tarjeta-radio: 24px;
   --fila-linea: var(--linea);
 
+  /* Las líneas de Figma son decorativas; el borde de un control necesita 3:1 */
+  --borde-control: color-mix(in srgb, var(--secundario) 75%, var(--linea));
+
   /* Opción, pestaña o filtro elegido */
   --elegido: var(--tinta);
   --sobre-elegido: var(--claro);
+  --borde-elegido: transparent;
   /* Renglón elegido en una lista */
   --renglon-elegido: var(--suave);
 }
@@ -34,6 +38,8 @@
   --peso-titulo: 600;
   --elegido: var(--acento);
   --sobre-elegido: var(--sobre-acento);
+  /* Milpa no alcanza 3:1 sobre claro: el borde oscuro distingue lo elegido sin depender del color */
+  --borde-elegido: var(--tinta);
   --renglon-elegido: var(--acento);
 }
 

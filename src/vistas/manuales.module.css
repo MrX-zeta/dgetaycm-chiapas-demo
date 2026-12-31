@@ -122,13 +122,13 @@
   .lista button {
     min-height: 44px;
     padding: 0 16px;
-    border: 1px solid var(--linea);
+    border: 1px solid var(--borde-control);
     background: var(--superficie);
     font-size: 15px;
   }
 
   .lista button[aria-pressed='true'] {
-    border-color: transparent;
+    border-color: var(--borde-elegido);
     background: var(--elegido);
     color: var(--sobre-elegido);
   }

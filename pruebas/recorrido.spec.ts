@@ -138,3 +138,45 @@ test('solo la política de privacidad dice que el sitio no es oficial, y nada se
     await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex, nofollow');
   }
 });
+
+test.describe('movimiento', () => {
+  const telon = '[class*=telon]';
+
+  test('el telón sale al cambiar de página, no en la primera carga ni al filtrar', async ({
+    page,
+  }) => {
+    await page.goto('/a/circulares/');
+    await expect(page.getByText('24 documentos').filter({ visible: true })).toBeVisible();
+    await expect(page.locator(telon)).toHaveCount(0);
+    await page.goto('/a/circulares/?filtros=1');
+    await page.getByLabel('Semestre').selectOption('6');
+    await expect(page).toHaveURL(/semestre=6/);
+    await expect(page.locator(telon)).toHaveCount(0);
+
+    await page.getByRole('link', { name: 'Manuales', exact: true }).click();
+    await expect(page).toHaveURL(/manuales/);
+    await expect(page.locator(telon)).toHaveCount(1);
+    await page.getByRole('link', { name: NOMBRES.b }).click();
+    await expect(page.locator(`[data-propuesta=b] ${telon}`)).toHaveCount(1);
+  });
+
+  test('con movimiento reducido no hay telón ni desplazamientos', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto('/a/circulares/');
+    await page.getByRole('link', { name: 'Manuales', exact: true }).click();
+    await expect(
+      page.getByRole('heading', { level: 1, name: 'Manuales y normativa' }),
+    ).toBeVisible();
+    await expect(page.locator(telon)).toBeHidden();
+    const conDesplazamiento = await page.evaluate(
+      () =>
+        [...document.querySelectorAll('*')].filter(
+          (elemento) =>
+            /transform|translate|width|height|all/.test(
+              getComputedStyle(elemento).transitionProperty,
+            ) && getComputedStyle(elemento).transitionDuration !== '0s',
+        ).length,
+    );
+    expect(conDesplazamiento).toBe(0);
+  });
+});

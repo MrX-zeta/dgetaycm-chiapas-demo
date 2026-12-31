@@ -146,7 +146,7 @@
   height: 88px;
   margin: 0 auto;
   padding: 8px 8px 8px 27px;
-  border-color: var(--linea);
+  border-color: var(--borde-control);
   border-radius: 22px;
   background: var(--claro);
   box-shadow: 0 14px 32px -12px rgb(18 18 18 / 0.14);
@@ -175,7 +175,7 @@
   width: 380px;
   height: 52px;
   padding: 5px 5px 5px 17px;
-  border-color: var(--linea);
+  border-color: var(--borde-control);
   border-radius: 14px;
 }
 

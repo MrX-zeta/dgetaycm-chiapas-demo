@@ -124,7 +124,7 @@
     align-items: center;
     height: 44px;
     padding: 0 16px;
-    border: 0;
+    border: 1px solid var(--borde-elegido);
     border-radius: 12px;
     background: var(--elegido);
     color: var(--sobre-elegido);

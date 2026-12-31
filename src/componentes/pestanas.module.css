@@ -9,7 +9,7 @@
   position: relative;
   height: 44px;
   padding: 0 16px;
-  border: 1px solid var(--linea);
+  border: 1px solid var(--borde-control);
   border-radius: 12px;
   background: none;
   font-size: 15px;
@@ -21,7 +21,7 @@
 }
 
 .lista button[aria-selected='true'] {
-  border-color: transparent;
+  border-color: var(--borde-elegido);
   color: var(--sobre-elegido);
 }
 

@@ -110,7 +110,7 @@
   max-width: 100%;
   height: 44px;
   padding: 0 16px;
-  border: 1px solid var(--linea);
+  border: 1px solid var(--borde-control);
   border-radius: 12px;
   background: var(--superficie);
   font-size: 15px;
@@ -126,7 +126,7 @@
 }
 
 .opcion:is(:has(:checked), [aria-pressed='true']) {
-  border-color: transparent;
+  border-color: var(--borde-elegido);
   background: var(--elegido);
   color: var(--sobre-elegido);
 }

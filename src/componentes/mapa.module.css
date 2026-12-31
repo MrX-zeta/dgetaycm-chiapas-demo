@@ -148,7 +148,7 @@
   right: 14px;
   z-index: 2;
   overflow: hidden;
-  border: 1px solid var(--linea);
+  border: 1px solid var(--borde-control);
   border-radius: 12px;
   background: var(--superficie);
 }

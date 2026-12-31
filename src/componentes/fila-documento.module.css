@@ -146,7 +146,7 @@ a.titulo:focus-visible::after {
 }
 
 :global([data-propuesta='b']) .descargar {
-  border: 1px solid var(--linea);
+  border: 1px solid var(--borde-control);
   border-radius: 22px;
 }
 

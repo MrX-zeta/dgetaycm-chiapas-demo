@@ -34,6 +34,7 @@ export function Buscador({
   return (
     <form
       role="search"
+      aria-label={forma === 'compacta' ? 'Buscador del encabezado' : 'Buscador'}
       action={destino}
       className={`${css.buscador} ${css[forma]}`}
       onSubmit={(evento) => {
