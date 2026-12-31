@@ -1,0 +1,21 @@
+.telon {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: var(--acento);
+  pointer-events: none;
+  animation: subir 600ms var(--ease-in-out) forwards;
+}
+
+@keyframes subir {
+  to {
+    visibility: hidden;
+    transform: translateY(-100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .telon {
+    display: none;
+  }
+}

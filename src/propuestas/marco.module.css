@@ -1,0 +1,158 @@
+.saltar {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 90;
+  padding: 12px 18px;
+  border-radius: 12px;
+  background: var(--tinta);
+  color: var(--claro);
+  font-weight: 600;
+}
+
+.saltar:not(:focus) {
+  clip-path: inset(50%);
+  pointer-events: none;
+}
+
+.principal:focus,
+main:focus {
+  outline: 0;
+  box-shadow: none;
+}
+
+.principal {
+  display: grid;
+  gap: var(--separacion);
+}
+
+:global([data-propuesta='a']) .principal,
+:global([data-propuesta='b']) .principal {
+  margin: 0 var(--margen);
+}
+
+:global([data-propuesta='c']) .principal {
+  gap: 24px;
+}
+
+.portada {
+  min-width: 0;
+  padding: 36px 40px;
+  border-radius: 24px;
+  background: var(--suave);
+}
+
+.marca {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.lomo {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+  margin: 20px var(--margen) 24px;
+}
+
+:global([data-propuesta='b']) .portada {
+  --texto-encabezado: var(--claro);
+
+  position: relative;
+  padding-bottom: 40px;
+  overflow: hidden;
+  background: var(--tinta);
+  color: var(--claro);
+}
+
+:global([data-propuesta='b']) .portada > :not(.surcos) {
+  position: relative;
+}
+
+.surcos {
+  position: absolute;
+  top: 4px;
+  right: -20px;
+  width: 560px;
+  height: 210px;
+  fill: none;
+  stroke: var(--acento);
+  stroke-width: 2;
+  opacity: 0.22;
+}
+
+.surcos path {
+  vector-effect: non-scaling-stroke;
+}
+
+.portada[data-vista='inicio'] .surcos {
+  inset: auto -20px -71px;
+  width: calc(100% + 40px);
+  height: 326px;
+}
+
+@media (max-width: 899px) {
+  .portada {
+    padding: 22px 20px;
+  }
+
+  :global([data-propuesta='b']) .portada {
+    padding-bottom: 24px;
+  }
+
+  :global([data-propuesta='c']) .principal {
+    gap: 16px;
+  }
+
+  .marca {
+    font-size: 16px;
+  }
+
+  .lomo {
+    height: 52px;
+    margin: 12px 20px 8px;
+  }
+
+  .buscador {
+    display: none;
+  }
+
+  /* B en Inicio: marca, portada, menú y luego el resto */
+  .parcelas {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .parcelas .marca {
+    display: grid;
+    align-items: center;
+    height: 52px;
+    margin: 12px 20px 0;
+  }
+
+  .portada:not([data-vista='inicio']) .surcos {
+    display: none;
+  }
+
+  .portada[data-vista='inicio'] .surcos {
+    bottom: -49px;
+    height: 227px;
+  }
+}
+
+@media (max-width: 899px) {
+  .parcelas[data-vista='inicio'] .principal {
+    display: contents;
+  }
+
+  .parcelas[data-vista='inicio'] .portada {
+    order: 1;
+    margin: 8px 16px 0;
+  }
+
+  .parcelas[data-vista='inicio'] .principal > :not(.portada) {
+    order: 3;
+  }
+}

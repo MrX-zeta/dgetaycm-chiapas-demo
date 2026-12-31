@@ -1,0 +1,89 @@
+/* En C el menú cambia de forma en todos los anchos; en A y B, solo en celular */
+:global([data-propuesta='c']) .menu[data-fija] {
+  animation: aparecer 200ms var(--ease-out);
+}
+
+:global([data-propuesta='c']) .menu[data-fija='true'] {
+  animation-name: bajar;
+}
+
+/* Una sola fila que se desliza, para el menú que ya salió de la pantalla en celular */
+@media (max-width: 899px) {
+  .menu[data-fija] {
+    animation: aparecer 200ms var(--ease-out);
+  }
+
+  .menu[data-fija='true'] {
+    animation-name: bajar;
+  }
+
+  .menu[data-fija='true'] {
+    position: fixed;
+    top: var(--barra-arriba);
+    right: 16px;
+    left: 16px;
+    z-index: 50;
+    height: var(--barra-alto);
+    overflow: hidden;
+    border-radius: 20px;
+    background: var(--barra-fondo);
+    box-shadow: 0 10px 24px -10px rgb(13 13 20 / 0.24);
+  }
+
+  .menu[data-fija='true'] ul {
+    position: relative;
+    display: flex;
+    gap: 2px;
+    align-items: center;
+    height: 100%;
+    padding: 0 6px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .menu[data-fija='true'] a {
+    display: grid;
+    flex: none;
+    place-items: center;
+    height: 44px;
+    padding: 0 10px;
+    border: 0;
+    border-radius: 14px;
+    background: none;
+    color: var(--barra-texto);
+    font-size: 15px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .menu[data-fija='true'] a[aria-current] {
+    background: var(--barra-elegido);
+    color: var(--barra-sobre-elegido);
+  }
+
+  /* El anillo va por dentro: la barra recorta lo que sale de ella */
+  .menu[data-fija='true'] a:focus-visible {
+    outline-offset: -3px;
+    box-shadow: none;
+  }
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes bajar {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu[data-fija],
+  :global([data-propuesta='c']) .menu[data-fija] {
+    animation: none;
+  }
+}

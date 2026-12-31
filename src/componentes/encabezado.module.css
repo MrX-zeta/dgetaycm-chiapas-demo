@@ -53,4 +53,8 @@
   .descripcion {
     font-size: 16px;
   }
+
+  :global([data-propuesta='c']) .encabezado {
+    padding: 0 8px;
+  }
 }

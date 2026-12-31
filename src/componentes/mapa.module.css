@@ -178,7 +178,7 @@
   }
 }
 
-.elegido {
+.mapa .elegido {
   display: grid;
   gap: 10px;
   padding: 18px;
@@ -200,7 +200,7 @@
 
 @media (min-width: 900px) {
   /* La tarjeta sigue a su marcador sin salirse del mapa */
-  .elegido {
+  .mapa .elegido {
     position: absolute;
     top: clamp(
       16px,
@@ -235,7 +235,7 @@
     height: 460px;
   }
 
-  .elegido {
+  .mapa .elegido {
     gap: 8px;
     margin-top: 16px;
     padding: 20px;
@@ -251,7 +251,7 @@
 
   .nombre,
   .ciudad {
-    font-size: 13px;
+    font-size: 12px;
   }
 
   .plantel[data-lado='izquierda'] .nombre {

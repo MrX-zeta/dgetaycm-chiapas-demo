@@ -1,0 +1,72 @@
+.columnas {
+  display: grid;
+  gap: var(--separacion);
+  align-items: start;
+}
+
+.lateral {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+
+.encabezadoVacio {
+  --color-barra: color-mix(in srgb, currentColor 16%, transparent);
+}
+
+.archivos {
+  display: grid;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.acciones {
+  display: grid;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.cabeza {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.pagina {
+  color: var(--secundario);
+}
+
+.tituloVacio {
+  display: grid;
+  align-items: center;
+  height: 1.15em;
+  margin-top: 20px;
+}
+
+.archivoVacio {
+  display: grid;
+  flex: 1;
+  gap: 11px;
+  align-content: center;
+}
+
+@media (min-width: 900px) {
+  .columnas {
+    grid-template-columns: minmax(300px, 420px) minmax(0, 1fr);
+  }
+
+  :global([data-propuesta='a']) .columnas {
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 420px);
+  }
+
+  :global([data-propuesta='a']) .lateral {
+    order: 1;
+  }
+}
+
+@media (max-width: 899px) {
+  .pagina {
+    display: none;
+  }
+}

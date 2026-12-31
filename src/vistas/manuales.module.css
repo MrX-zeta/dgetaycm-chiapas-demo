@@ -1,0 +1,135 @@
+.columnas {
+  display: grid;
+  gap: var(--separacion);
+  align-items: start;
+}
+
+.columnas > *,
+.temas {
+  min-width: 0;
+}
+
+.titulo,
+.grupo {
+  font-size: var(--titulo-tarjeta);
+}
+
+.grupo {
+  margin-bottom: 6px;
+}
+
+.grupos {
+  display: grid;
+  gap: 16px;
+}
+
+.vacio {
+  display: grid;
+  gap: 16px;
+  justify-items: start;
+  font-size: 17px;
+}
+
+.lista button {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 46px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 12px;
+  background: none;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: left;
+  transition: background-color 160ms ease;
+}
+
+.lista button[aria-pressed='true'] {
+  background: var(--renglon-elegido);
+}
+
+.cuantos {
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.lista button:not([aria-pressed='true']) .cuantos {
+  color: var(--secundario);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .lista button:not([aria-pressed='true']):hover {
+    background: color-mix(in srgb, var(--renglon-elegido) 35%, transparent);
+  }
+}
+
+@media (min-width: 900px) {
+  .temas {
+    display: grid;
+    gap: 12px;
+    padding: var(--relleno);
+    border: var(--tarjeta-borde);
+    border-radius: var(--tarjeta-radio);
+    background: var(--tarjeta-fondo);
+  }
+
+  .lista {
+    display: grid;
+    gap: 2px;
+  }
+
+  :global([data-propuesta='a']) .temas {
+    grid-template-columns: auto minmax(220px, 1fr);
+    gap: 8px;
+    align-items: center;
+    padding: 20px 24px;
+  }
+
+  :global([data-propuesta='a']) .temas > :nth-child(2) {
+    order: 1;
+  }
+
+  :global([data-propuesta='a']) .titulo {
+    display: none;
+  }
+
+  :global([data-propuesta='b']) .columnas,
+  :global([data-propuesta='c']) .columnas {
+    grid-template-columns: minmax(260px, 328px) minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 899px) {
+  .temas {
+    display: grid;
+    gap: 16px;
+  }
+
+  .titulo,
+  .cuantos {
+    display: none;
+  }
+
+  .lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .lista button {
+    min-height: 44px;
+    padding: 0 16px;
+    border: 1px solid var(--linea);
+    background: var(--superficie);
+    font-size: 15px;
+  }
+
+  .lista button[aria-pressed='true'] {
+    border-color: transparent;
+    background: var(--elegido);
+    color: var(--sobre-elegido);
+  }
+}

@@ -28,7 +28,7 @@ export function Encabezado({ migas, titulo, descripcion }: Props) {
         </nav>
       )}
       <h1 className={css.titulo}>{titulo}</h1>
-      {descripcion && <p className={css.descripcion}>{descripcion}</p>}
+      {descripcion && <div className={css.descripcion}>{descripcion}</div>}
     </div>
   );
 }

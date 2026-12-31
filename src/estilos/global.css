@@ -30,6 +30,7 @@ body {
 }
 
 [data-propuesta] {
+  display: flow-root;
   min-height: 100dvh;
   /* Lugar para el cambio de propuesta, que flota abajo */
   padding-bottom: 74px;

@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "vista": "node pruebas/servidor.mjs",
+    "postbuild": "node herramientas/corregir-segmentos.mjs",
+    "vista": "node herramientas/servidor.mjs",
     "lint": "eslint . --max-warnings 0 && prettier --check .",
     "formato": "prettier --write .",
     "tipos": "next typegen && tsc --noEmit",

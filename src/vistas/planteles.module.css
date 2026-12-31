@@ -1,0 +1,70 @@
+.planteles {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+.columnas {
+  display: grid;
+  gap: 16px;
+}
+
+.columnas > * {
+  min-width: 0;
+}
+
+.lista {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vacio {
+  display: grid;
+  gap: 11px;
+  align-content: center;
+  height: 74px;
+  padding-left: 12px;
+  border-bottom: 1px solid var(--linea);
+}
+
+.vacio:last-child {
+  border-bottom: 0;
+}
+
+.sinPlanteles {
+  display: grid;
+  gap: 16px;
+  justify-items: start;
+  padding: 12px 8px;
+}
+
+@media (min-width: 900px) {
+  .vista {
+    display: none;
+  }
+
+  .columnas {
+    grid-template-columns: minmax(300px, 400px) minmax(0, 1fr);
+  }
+
+  :global([data-propuesta='b']) .columnas {
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 400px);
+  }
+
+  :global([data-propuesta='b']) .columnas > :first-child {
+    order: 1;
+  }
+
+  .lista {
+    min-height: 700px;
+    padding: 20px 16px 12px;
+  }
+}
+
+@media (max-width: 899px) {
+  .columnas[data-vista='lista'] > :last-child,
+  .columnas[data-vista='mapa'] > :first-child {
+    display: none;
+  }
+}

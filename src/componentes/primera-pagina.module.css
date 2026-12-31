@@ -10,10 +10,10 @@
 .hoja {
   display: flex;
   flex-direction: column;
-  gap: 2.8%;
+  gap: 15.6px;
   width: min(520px, 100%);
   aspect-ratio: 520 / 640;
-  padding: 10%;
+  padding: 52px;
   border: 1px solid var(--linea);
   border-radius: 8px;
   background: var(--superficie);
@@ -43,7 +43,7 @@
 }
 
 .hoja span:nth-child(8) {
-  height: 31%;
+  height: 166px;
 }
 
 .hoja[data-cargando='false'] span:nth-child(8) {
@@ -57,7 +57,13 @@
   }
 
   .hoja {
+    gap: 6.9px;
     width: 230px;
     aspect-ratio: 230 / 300;
+    padding: 23px;
+  }
+
+  .hoja span:nth-child(8) {
+    height: 78px;
   }
 }

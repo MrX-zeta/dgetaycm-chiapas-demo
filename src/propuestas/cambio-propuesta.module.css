@@ -1,0 +1,36 @@
+.cambio {
+  position: fixed;
+  bottom: 16px;
+  left: 50%;
+  z-index: 60;
+  display: flex;
+  gap: 8px;
+  padding: 6px;
+  border: 1px solid var(--claro);
+  border-radius: 18px;
+  background: var(--tinta);
+  color: var(--claro);
+  box-shadow: 0 10px 24px -10px rgb(13 13 20 / 0.4);
+  transform: translateX(-50%);
+}
+
+.cambio a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: background-color 160ms ease;
+}
+
+.cambio a[aria-current] {
+  background: var(--claro);
+  color: var(--tinta);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .cambio a:not([aria-current]):hover {
+    background: color-mix(in srgb, var(--claro) 18%, transparent);
+  }
+}

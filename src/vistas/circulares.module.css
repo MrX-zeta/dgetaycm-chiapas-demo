@@ -1,0 +1,169 @@
+.vista {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--separacion);
+}
+
+.columnas {
+  display: grid;
+  gap: var(--separacion);
+  align-items: start;
+}
+
+.atajos,
+.mas {
+  display: none;
+}
+
+.filtros {
+  display: grid;
+  gap: 16px;
+}
+
+.titulo {
+  font-size: var(--titulo-tarjeta);
+}
+
+.previo {
+  display: none;
+}
+
+.cuantos {
+  display: none;
+  color: var(--secundario);
+  font-size: 15px;
+}
+
+.paginas {
+  display: flex;
+  gap: 10px;
+  align-items: end;
+  min-height: 60px;
+  padding-top: 14px;
+}
+
+.espera {
+  display: grid;
+  align-items: end;
+  min-height: 60px;
+}
+
+.paginas p {
+  margin-right: auto;
+  color: var(--secundario);
+  font-size: 16px;
+}
+
+.paginas [aria-disabled='true'] {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.vacio {
+  display: grid;
+  gap: 16px;
+  justify-items: start;
+  padding: 24px 0;
+  font-size: 17px;
+}
+
+.columnas,
+.filtros,
+.lista {
+  min-width: 0;
+}
+
+/* B y C: filtros al lado, cada uno en su tarjeta. A: una sola tarjeta con los filtros arriba */
+:global([data-propuesta='a']) .columnas,
+:global([data-propuesta='b']) :is(.filtros, .lista),
+:global([data-propuesta='c']) :is(.filtros, .lista) {
+  padding: var(--relleno);
+  border: var(--tarjeta-borde);
+  border-radius: var(--tarjeta-radio);
+  background: var(--tarjeta-fondo);
+}
+
+@media (min-width: 900px) {
+  :global([data-propuesta='a']) .columnas {
+    gap: 20px;
+  }
+
+  :global([data-propuesta='a']) .filtros {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+    align-items: end;
+  }
+
+  :global([data-propuesta='a']) .titulo {
+    display: none;
+  }
+
+  :global([data-propuesta='b']) .columnas,
+  :global([data-propuesta='c']) .columnas {
+    grid-template-columns: minmax(240px, 328px) minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 899px) {
+  .columnas,
+  :global([data-propuesta='a']) .columnas {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 0;
+    border: 0;
+    background: none;
+  }
+
+  .atajos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .ficha {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    height: 44px;
+    padding: 0 16px;
+    border: 0;
+    border-radius: 12px;
+    background: var(--elegido);
+    color: var(--sobre-elegido);
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  .filtros[data-abierto='false'] {
+    display: none;
+  }
+
+  .titulo {
+    display: none;
+  }
+
+  :global([data-propuesta='a']) :is(.filtros, .lista) {
+    padding: var(--relleno);
+    border: var(--tarjeta-borde);
+    border-radius: var(--tarjeta-radio);
+    background: var(--tarjeta-fondo);
+  }
+
+  .previo {
+    display: grid;
+  }
+
+  .cuantos {
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .paginas {
+    display: none;
+  }
+
+  .mas {
+    display: flex;
+    width: 100%;
+    margin-top: 18px;
+  }
+}
