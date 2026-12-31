@@ -139,6 +139,7 @@
   clip-path: none;
 }
 
+/* La primera carpeta es el segundo elemento: antes va "Inicio", oculto fuera de la barra fija */
 @media (min-width: 900px) {
   .menu:not([data-fija='true']) ul {
     display: grid;
@@ -149,28 +150,28 @@
     padding: 16px 0 0 32px;
   }
 
-  .menu:not([data-fija='true']) .carpeta:first-child a {
+  .menu:not([data-fija='true']) .carpeta:nth-child(2) a {
     padding-left: 28px;
     border-top-left-radius: var(--radio);
     background-position: 0 0;
     background-size: calc(100% - 11px) 100%;
   }
 
-  .menu:not([data-fija='true']) .carpeta:first-child::before {
+  .menu:not([data-fija='true']) .carpeta:nth-child(2)::before {
     border-top-left-radius: 0;
   }
 
-  .menu:not([data-fija='true']) .carpeta:first-child a::before,
-  .menu:not([data-fija='true']) .carpeta:nth-child(7) a::after {
+  .menu:not([data-fija='true']) .carpeta:nth-child(2) a::before,
+  .menu:not([data-fija='true']) .carpeta:nth-child(8) a::after {
     display: none;
   }
 
-  .menu:not([data-fija='true']) .carpeta:nth-child(7) a {
+  .menu:not([data-fija='true']) .carpeta:nth-child(8) a {
     border-top-right-radius: var(--radio);
     background-size: calc(100% - 25px) 100%;
   }
 
-  .menu:not([data-fija='true']) .carpeta:nth-child(7)::before {
+  .menu:not([data-fija='true']) .carpeta:nth-child(8)::before {
     border-top-right-radius: 0;
   }
 
@@ -223,7 +224,7 @@
     padding: 0 10px;
   }
 
-  .menu:not([data-fija='true']) .carpeta:not(:first-child) a {
+  .menu:not([data-fija='true']) .carpeta:not(:nth-child(2)) a {
     padding-left: 26px;
     letter-spacing: -0.02em;
   }

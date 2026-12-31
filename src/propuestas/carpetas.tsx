@@ -4,6 +4,7 @@ import Link from 'next/link';
 import type { CSSProperties, ReactNode } from 'react';
 import barra from './barra-fija.module.css';
 import css from './carpetas.module.css';
+import { InicioEnBarra } from './inicio-en-barra';
 import { listarEnlaces, type Enlace, type Vista } from './menu';
 import { useBarraFija } from './use-barra-fija';
 import { usePropuesta } from './use-propuesta';
@@ -42,6 +43,7 @@ export function Carpetas({ vista, children }: { vista: Vista; children: ReactNod
       <div ref={hueco} className={css.hueco}>
         <nav aria-label="Secciones" className={`${css.menu} ${barra.menu}`} data-fija={estaFija}>
           <ul ref={lista}>
+            <InicioEnBarra vista={vista} />
             {enlaces.map(({ id, nombre, ruta }, i) => (
               <li
                 key={id}

@@ -30,6 +30,34 @@ for (const propuesta of PROPUESTAS) {
       expect(errores).toEqual([]);
     });
 
+    test('el nombre del sitio regresa a Inicio de la misma propuesta', async ({ page }) => {
+      await page.goto(`/${propuesta}/circulares/`);
+      // Al terminar la carga, React ya reemplazó el HTML inicial
+      await expect(page.locator('[aria-busy=true]')).toHaveCount(0);
+      const nombre = page.getByRole('link', { name: /DGETAYCM Chiapas\s*, ir a Inicio$/ });
+      expect((await nombre.boundingBox())?.height).toBeGreaterThanOrEqual(44);
+      await nombre.click();
+      await expect(page).toHaveURL(new RegExp(`/${propuesta}/$`));
+      await expect(
+        page.getByRole('heading', { level: 1, name: 'Área académica DGETAYCM Chiapas' }),
+      ).toBeVisible();
+    });
+
+    test('en celular, la barra fija regresa con "Inicio"', async ({ page, isMobile }) => {
+      test.skip(!isMobile, 'en web el nombre o "Recientes" siguen a la vista');
+      await page.goto(`/${propuesta}/planteles/`);
+      await expect(page.locator('[aria-busy=true]')).toHaveCount(0);
+      const menu = page.getByRole('navigation', { name: 'Secciones' });
+      const inicio = menu.getByRole('link', { name: 'Inicio', exact: true });
+      await expect(inicio).toBeHidden();
+
+      await page.evaluate(() => window.scrollTo(0, 500));
+      await expect(menu.getByRole('link', { name: 'Planteles' })).toBeInViewport({ ratio: 1 });
+      await expect(menu.getByRole('link').first()).toHaveText('Inicio');
+      await inicio.click();
+      await expect(page).toHaveURL(new RegExp(`/${propuesta}/$`));
+    });
+
     test('los filtros viven en la URL y se conservan al cambiar de propuesta', async ({ page }) => {
       await page.goto(`/${propuesta}/circulares/?ciclo=2025-2026&semestre=6`);
       const lista = page.getByRole('region', { name: 'Documentos' }).getByRole('listitem');
@@ -126,6 +154,29 @@ for (const propuesta of PROPUESTAS) {
     }
   });
 }
+
+test('en A, el nombre y las secciones caben en una línea de 900 a 1440 px', async ({
+  page,
+  isMobile,
+}) => {
+  test.skip(isMobile, 'cambia el ancho por su cuenta');
+  await page.goto('/a/circulares/');
+  await expect(page.locator('[aria-busy=true]')).toHaveCount(0);
+  await page.evaluate(() => document.fonts.ready);
+  for (const width of [900, 1024, 1159, 1160, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    const cajas = await page
+      .locator('header a')
+      .filter({ visible: true })
+      .evaluateAll((enlaces) => enlaces.map((e) => e.getBoundingClientRect().toJSON()));
+    expect(cajas).toHaveLength(7);
+    for (const [i, caja] of cajas.entries()) {
+      expect(caja.height, `${width} px`).toBe(44);
+      if (i > 0) expect(caja.left, `${width} px`).toBeGreaterThanOrEqual(cajas[i - 1].right);
+    }
+    expect(cajas[6].right).toBeLessThanOrEqual(width - 40);
+  }
+});
 
 test('solo la política de privacidad dice que el sitio no es oficial, y nada se indexa', async ({
   page,

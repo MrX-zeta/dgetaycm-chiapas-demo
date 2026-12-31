@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import type { ReactNode } from 'react';
 import { Buscador } from '@/componentes/buscador';
 import { Pie } from '@/componentes/pie';
@@ -13,17 +14,29 @@ import { usePropuesta } from './use-propuesta';
 type Props = { vista: Vista; encabezado: ReactNode; children: ReactNode };
 
 function Marca({ vista }: { vista: Vista }) {
+  const propuesta = usePropuesta();
+  if (vista === 'inicio' && propuesta !== 'a') {
+    return <p className={css.marca}>Repositorio de documentos</p>;
+  }
   return (
-    <p className={css.marca}>
-      {vista === 'inicio' ? 'Repositorio de documentos' : 'Área académica DGETAYCM Chiapas'}
-    </p>
+    <Link
+      href={`/${propuesta}/`}
+      className={css.marca}
+      data-vista={vista}
+      aria-current={vista === 'inicio' ? 'page' : undefined}
+    >
+      <span>
+        <span className={css.area}>Área académica </span>DGETAYCM Chiapas
+        <span className="solo-lector">, ir a Inicio</span>
+      </span>
+    </Link>
   );
 }
 
 function MarcoClasica({ vista, encabezado, children }: Props) {
   return (
     <>
-      <Secciones vista={vista} />
+      <Secciones vista={vista} marca={<Marca vista={vista} />} />
       <main id="contenido" className={css.principal} tabIndex={-1}>
         <div className={css.portada} data-vista={vista}>
           {encabezado}

@@ -48,7 +48,17 @@
     background: var(--barra-fondo);
   }
 
+  .hueco {
+    min-width: 0;
+  }
+
+  :global([data-propuesta='a']) .hueco {
+    flex: 1;
+  }
+
   :global([data-propuesta='a']) .cabecera {
+    display: flex;
+    align-items: center;
     margin: 16px var(--margen);
     box-shadow: 0 10px 24px -10px rgb(13 13 20 / 0.18);
   }

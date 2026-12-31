@@ -7,6 +7,10 @@
   animation-name: bajar;
 }
 
+.inicio {
+  display: none;
+}
+
 /* Una sola fila que se desliza, para el menú que ya salió de la pantalla en celular */
 @media (max-width: 899px) {
   .menu[data-fija] {
@@ -28,6 +32,10 @@
     border-radius: 20px;
     background: var(--barra-fondo);
     box-shadow: 0 10px 24px -10px rgb(13 13 20 / 0.24);
+  }
+
+  .menu[data-fija='true'] .inicio {
+    display: block;
   }
 
   .menu[data-fija='true'] ul {
