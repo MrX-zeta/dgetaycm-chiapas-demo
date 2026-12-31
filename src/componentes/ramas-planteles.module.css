@@ -1,0 +1,138 @@
+.plantel {
+  border-bottom: 1px solid var(--linea);
+}
+
+.plantel:last-child {
+  border-bottom: 0;
+}
+
+.fila {
+  position: relative;
+  border-radius: 12px;
+  transition: background-color 160ms ease;
+}
+
+.fila[data-elegido='true'] {
+  background: var(--renglon-elegido);
+}
+
+.nombre {
+  display: block;
+  width: 100%;
+  min-height: 73px;
+  padding: 14px 12px 14px 40px;
+  border: 0;
+  border-radius: 12px;
+  background: none;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.38;
+  text-align: left;
+}
+
+.detalle {
+  display: block;
+  margin-top: 1px;
+  color: var(--secundario);
+  font-size: 15px;
+  font-weight: 400;
+}
+
+/* Sobre milpa, el texto secundario no alcanza 4.5:1 */
+.fila[data-elegido='true'] .detalle {
+  color: var(--tinta);
+}
+
+.flecha {
+  position: absolute;
+  top: 50%;
+  left: -4px;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-top: -22px;
+  border: 0;
+  border-radius: 12px;
+  background: none;
+}
+
+.flecha svg {
+  transition: transform 200ms var(--ease-out);
+}
+
+.flecha[aria-expanded='true'] svg {
+  transform: rotate(90deg);
+}
+
+.pliegue {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 300ms var(--ease-out);
+}
+
+.pliegue[data-abierto='true'] {
+  grid-template-rows: 1fr;
+}
+
+.doblez {
+  position: relative;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.ramas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  fill: none;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  opacity: 0;
+  transition: opacity 200ms ease;
+}
+
+.pliegue[data-abierto='true'] .ramas {
+  opacity: 1;
+  transition: opacity 250ms ease 100ms;
+}
+
+.base {
+  stroke: var(--secundario);
+}
+
+.alcance {
+  stroke: var(--boton);
+  stroke-width: 2.5;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 400ms var(--ease-out);
+}
+
+/* Con las puntas redondas asomaría un punto aunque el trazo mida cero */
+.pliegue:not([data-elegido='true']) .alcance {
+  stroke-linecap: butt;
+}
+
+.pliegue[data-elegido='true'][data-abierto='true'] .alcance {
+  stroke-dashoffset: 0;
+}
+
+.extension {
+  height: 74px;
+  padding: 14px 12px 14px 54px;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.38;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .fila:not([data-elegido='true']):hover {
+    background: color-mix(in srgb, var(--renglon-elegido) 35%, transparent);
+  }
+
+  .flecha:hover {
+    background: color-mix(in srgb, var(--tinta) 8%, transparent);
+  }
+}

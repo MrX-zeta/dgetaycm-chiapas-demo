@@ -1,0 +1,31 @@
+.tipo {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 52px;
+  height: 36px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.pdf {
+  background: var(--pdf-fondo);
+  color: var(--pdf-texto);
+}
+
+.word {
+  background: var(--word-fondo);
+  color: var(--word-texto);
+}
+
+.excel {
+  background: var(--excel-fondo);
+  color: var(--excel-texto);
+}
+
+.imagen {
+  background: var(--imagen-fondo);
+  color: var(--imagen-texto);
+}

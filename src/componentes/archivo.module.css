@@ -1,0 +1,46 @@
+.archivo {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--linea);
+}
+
+.archivo:last-child {
+  border-bottom: 0;
+}
+
+.texto {
+  flex: 1;
+  min-width: 0;
+}
+
+.nombre {
+  font-weight: 600;
+}
+
+.dato {
+  margin-top: 1px;
+  color: var(--secundario);
+  font-size: 15px;
+}
+
+/* Botón cuadrado para descargar o quitar */
+.accion {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--linea);
+  border-radius: 12px;
+  background: none;
+  transition: background-color 160ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .accion:hover {
+    background: color-mix(in srgb, var(--tinta) 8%, transparent);
+  }
+}

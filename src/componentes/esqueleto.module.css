@@ -1,0 +1,31 @@
+/* Si la carga tarda menos de 200 ms, el esqueleto ocupa su lugar pero no se alcanza a ver */
+.esqueleto {
+  animation: mostrar 1ms 200ms both;
+}
+
+.barra {
+  display: block;
+  max-width: 100%;
+  height: 12px;
+  border-radius: 6px;
+  background: var(--linea);
+  animation: pulso 900ms ease-in-out infinite alternate;
+}
+
+@keyframes mostrar {
+  from {
+    visibility: hidden;
+  }
+}
+
+@keyframes pulso {
+  to {
+    opacity: 0.5;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .barra {
+    animation: none;
+  }
+}

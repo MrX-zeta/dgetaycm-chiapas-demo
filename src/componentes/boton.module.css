@@ -1,0 +1,53 @@
+.boton {
+  display: inline-flex;
+  gap: 9px;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 22px;
+  border: 1px solid var(--tinta);
+  border-radius: 14px;
+  background: none;
+  color: var(--tinta);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  transition:
+    transform 160ms var(--ease-out),
+    background-color 160ms ease;
+}
+
+.principal {
+  border-color: var(--boton);
+  background: var(--boton);
+  color: var(--claro);
+}
+
+.bajo {
+  min-height: 46px;
+}
+
+.chico {
+  min-height: 44px;
+  padding: 0 16px;
+  font-size: 15px;
+}
+
+.boton:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.boton:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .boton:hover:not(:disabled) {
+    background: color-mix(in srgb, var(--tinta) 8%, transparent);
+  }
+  .principal:hover:not(:disabled) {
+    background: color-mix(in srgb, var(--boton) 86%, var(--claro));
+  }
+}

@@ -1,0 +1,104 @@
+.boton {
+  position: relative;
+  flex: none;
+  align-self: center;
+  width: var(--ancho-publicar, 180px);
+  height: var(--alto-publicar, 52px);
+  overflow: hidden;
+  border: 0;
+  border-radius: 14px;
+  background: var(--boton);
+  color: var(--claro);
+  font-weight: 600;
+  transition:
+    width 500ms var(--ease-resorte),
+    border-radius 500ms var(--ease-resorte),
+    background-color 200ms ease;
+}
+
+.boton[data-paso='1'] {
+  width: var(--alto-publicar, 52px);
+  border-radius: 28px;
+}
+
+.boton[data-paso='2'] {
+  background: var(--exito);
+  color: var(--tinta);
+}
+
+.boton[aria-disabled='true'] {
+  cursor: default;
+}
+
+.texto {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  transition:
+    transform 200ms var(--ease-out),
+    opacity 200ms var(--ease-out);
+}
+
+.texto[data-lugar='abajo'] {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+.texto[data-lugar='arriba'] {
+  opacity: 0;
+  transform: translateY(-8px);
+}
+
+.boton[data-paso='1'] .texto {
+  opacity: 0;
+}
+
+.boton[data-paso='2'] .texto {
+  padding-left: 28px;
+}
+
+.giro,
+.palomita {
+  position: absolute;
+  top: calc(50% - 12px);
+  width: 24px;
+  height: 24px;
+}
+
+.giro {
+  left: calc(50% - 12px);
+  border: 2.5px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  opacity: 0;
+}
+
+.boton[data-paso='1'] .giro {
+  opacity: 1;
+  animation: girar 700ms linear infinite;
+}
+
+.palomita {
+  left: calc(50% - 54px);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  opacity: 0;
+}
+
+.boton[data-paso='2'] .palomita {
+  stroke-dashoffset: 0;
+  opacity: 1;
+  transition: stroke-dashoffset 300ms var(--ease-out) 200ms;
+}
+
+@keyframes girar {
+  to {
+    transform: rotate(1turn);
+  }
+}

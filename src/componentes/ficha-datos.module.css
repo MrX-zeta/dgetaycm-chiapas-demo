@@ -1,0 +1,27 @@
+.ficha {
+  display: grid;
+  gap: 2px;
+}
+
+.ficha > div {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--linea);
+}
+
+.ficha > div:last-child {
+  border-bottom: 0;
+}
+
+.ficha dt {
+  flex: 0 0 130px;
+  color: var(--secundario);
+}
+
+.ficha dd {
+  flex: 1;
+  min-width: 0;
+  font-weight: 600;
+}

@@ -1,0 +1,39 @@
+.pie {
+  display: flex;
+  gap: 8px 24px;
+  align-items: center;
+  min-height: 56px;
+  margin: 28px var(--margen);
+  font-size: 15px;
+}
+
+.pie p {
+  margin-right: auto;
+  color: var(--secundario);
+}
+
+.pie a {
+  display: grid;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .pie a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+
+@media (max-width: 899px) {
+  .pie {
+    flex-wrap: wrap;
+    margin: 24px 20px;
+    font-size: 14px;
+  }
+
+  .pie p {
+    flex-basis: 100%;
+  }
+}

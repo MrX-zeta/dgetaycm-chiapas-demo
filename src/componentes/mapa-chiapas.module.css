@@ -1,0 +1,85 @@
+.mapa {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--claro);
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+:global([data-propuesta='b']) .mapa,
+:global([data-propuesta='c']) .mapa {
+  background: var(--fondo);
+}
+
+.vecinos {
+  fill: var(--suave);
+}
+
+.limites,
+.rios-vecinos {
+  stroke: var(--fondo);
+  stroke-width: 1.5;
+}
+
+.chiapas {
+  fill: var(--acento);
+}
+
+.carreteras {
+  stroke: var(--claro);
+  stroke-width: 3;
+}
+
+.rios {
+  stroke: var(--agua);
+  stroke-width: 2.5;
+}
+
+.presas {
+  fill: var(--agua);
+}
+
+.contorno {
+  stroke: var(--tinta);
+  stroke-width: 3;
+}
+
+.gota {
+  fill: var(--boton);
+  stroke: var(--claro);
+  stroke-width: 2;
+}
+
+.centro {
+  fill: var(--claro);
+}
+
+.pin {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+:global([data-propuesta='a']) .mapa {
+  --agua: color-mix(in srgb, var(--acento) 42%, var(--linea));
+}
+
+:global([data-propuesta='a']) .chiapas {
+  fill: var(--linea);
+}
+
+:global([data-propuesta='b']) .mapa {
+  --agua: var(--superficie);
+}
+
+:global([data-propuesta='b']) .carreteras {
+  stroke: var(--tinta);
+  opacity: 0.28;
+}
+
+:global([data-propuesta='c']) .mapa {
+  --agua: var(--acero);
+}

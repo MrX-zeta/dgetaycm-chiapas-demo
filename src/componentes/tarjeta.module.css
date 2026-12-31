@@ -1,0 +1,11 @@
+.tarjeta {
+  min-width: 0;
+  padding: var(--relleno);
+  border: var(--tarjeta-borde);
+  border-radius: var(--tarjeta-radio);
+  background: var(--tarjeta-fondo);
+}
+
+.titulo {
+  font-size: var(--titulo-tarjeta);
+}

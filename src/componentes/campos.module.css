@@ -1,0 +1,67 @@
+.campo {
+  display: grid;
+  gap: 6px;
+  align-content: start;
+  min-width: 0;
+}
+
+.etiqueta {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.control {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  height: 52px;
+}
+
+.control :is(input, select) {
+  width: 100%;
+  height: 100%;
+  padding: 0 14px;
+  border: 1px solid var(--secundario);
+  border-radius: 12px;
+  background: var(--superficie);
+  font-size: 16px;
+  line-height: 1.2;
+  appearance: none;
+}
+
+.control select {
+  padding-right: 38px;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+
+.control select + svg {
+  position: absolute;
+  right: 14px;
+  pointer-events: none;
+}
+
+.busqueda input {
+  padding-left: 42px;
+}
+
+.busqueda svg {
+  position: absolute;
+  left: 14px;
+  pointer-events: none;
+}
+
+.control input::placeholder {
+  color: var(--secundario);
+  opacity: 1;
+}
+
+.control :is(input, select)[aria-invalid='true'] {
+  border-color: var(--error);
+}
+
+.ayuda {
+  color: var(--secundario);
+  font-size: 14px;
+}

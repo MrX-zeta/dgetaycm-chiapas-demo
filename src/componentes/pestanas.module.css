@@ -1,0 +1,78 @@
+.lista {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.lista button {
+  position: relative;
+  height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--linea);
+  border-radius: 12px;
+  background: none;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.2;
+  transition:
+    color 200ms ease,
+    border-color 200ms ease;
+}
+
+.lista button[aria-selected='true'] {
+  border-color: transparent;
+  color: var(--sobre-elegido);
+}
+
+/* Cada pestaña lleva su base clara, que queda debajo del fondo que se desliza */
+.lista button::before {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  border-radius: 11px;
+  background: var(--superficie);
+  content: '';
+}
+
+.lista {
+  z-index: 0;
+}
+
+.fondo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--elegido);
+  transition:
+    transform 450ms var(--ease-pestana),
+    width 450ms var(--ease-pestana);
+}
+
+.panel[data-lado='1'],
+.panel[data-lado='-1'] {
+  --desde: 14px;
+
+  animation: entrar 300ms var(--ease-out);
+}
+
+.panel[data-lado='-1'] {
+  --desde: -14px;
+}
+
+@keyframes entrar {
+  from {
+    opacity: 0;
+    filter: blur(4px);
+    transform: translateX(var(--desde));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panel[data-lado] {
+    --desde: 0;
+  }
+}
